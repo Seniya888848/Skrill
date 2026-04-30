@@ -1,0 +1,5 @@
+flask
+flask-cors
+aiogram>=3.0.0
+aiohttp
+requests
